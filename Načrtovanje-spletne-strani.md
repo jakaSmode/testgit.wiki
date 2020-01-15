@@ -14,9 +14,9 @@ Za načrtovanje bom uporabil orodje MockingBird in izkoristil čim več možnost
 
 
 
-## Izdelava
+## Tema spletne strani
 
-
+Tema spletne strani je letalski ponudniki.
 
 
 
