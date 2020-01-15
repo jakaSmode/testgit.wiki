@@ -1,1 +1,1 @@
-Izdelal: Jaka Smode
+Jaka Smode
